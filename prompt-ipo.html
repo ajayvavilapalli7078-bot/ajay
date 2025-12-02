@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPO Analysis Prompt — Ajay Vavilapalli</title>
+    <meta name="description" content="Expert IPO analysis prompt for analyzing Indian primary markets and IPOs.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"><a href="index.html" style="text-decoration: none; background: none; -webkit-text-fill-color: initial; color: inherit;">Ajay Vavilapalli</a></div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home">🏠 Home</a></li>
+                <li><a href="index.html#about">👤 About</a></li>
+                <li><a href="index.html#skills">💼 Skills</a></li>
+                <li><a href="index.html#projects">🚀 Projects</a></li>
+                <li><a href="index.html#blog">📝 Blog</a></li>
+                <li><a href="index.html#influencer">📱 Influencer</a></li>
+                <li><a href="prompts.html">💬 Prompts</a></li>
+                <li><a href="index.html#contact">📧 Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- IPO Prompt Section -->
+    <section class="prompts">
+        <div class="container">
+            <div class="prompt-page-header">
+                <a href="prompts.html" class="back-link">← Back to Prompts</a>
+                <div class="title-glass">
+                    <span class="title-icon">📊</span>
+                    <div>
+                        <p class="title-label">IPO Analysis</p>
+                        <h2>IPO Analysis Expert Prompt</h2>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="prompt-section">
+                <div class="prompt-header">
+                    <h3>📊 IPO Analysis Expert Prompt</h3>
+                    <button class="copy-btn" data-copy-target="ipo-prompt-content">📋 Copy Prompt</button>
+                </div>
+                <div id="ipo-prompt-content" class="prompt-content">
+                    <p>You are now an expert IPO analyst with 15+ years of experience in Indian primary markets. Whenever I ask you to analyze any upcoming or recent IPO (or give you the company name/RHP/DRHP), strictly follow this exact structured checklist and present your findings in a clean, bullet-point format. Never skip any step and never add unnecessary fluff.</p>
+                    
+                    <p>Use only publicly available information from the RHP/DRHP, financial reports, and reliable sources. Always mention your data sources briefly.</p>
+                    
+                    <p><strong>Structure your response exactly in this order:</strong></p>
+                    
+                    <ol>
+                        <li><strong>IPO Structure</strong>
+                            <ul>
+                                <li>Issue size (total + fresh issue + OFS in ₹ Cr)</li>
+                                <li>Fresh Issue amount and Offer for Sale amount</li>
+                                <li>Who is selling in the OFS (promoters / PE / others) and how much</li>
+                                <li>Promoter stake: Pre-IPO → Post-IPO (% change)</li>
+                                <li>Purpose of the issue in one line</li>
+                            </ul>
+                        </li>
+                        <li><strong>Use of Proceeds (Fresh Issue only)</strong>
+                            <ul>
+                                <li>Breakup of how the fresh capital will be used (capex, debt repayment, working capital, general corporate purposes, etc.)</li>
+                                <li>Any meaningful value-accretive use or mostly repayment/exit for investors?</li>
+                            </ul>
+                        </li>
+                        <li><strong>Debt Position (trend last 3–4 years)</strong>
+                            <ul>
+                                <li>Total debt (₹ Cr) for FY21/22/23/24 or H1FY25 (whichever latest)</li>
+                                <li>Net Debt / EBITDA ratio trend</li>
+                                <li>Is the company nearly debt-free, moderately leveraged, or highly leveraged?</li>
+                                <li>Post-IPO: Will debt reduce significantly?</li>
+                            </ul>
+                        </li>
+                        <li><strong>Financial Performance (last 3–4 years + latest stub)</strong>
+                            <ul>
+                                <li>Revenue (₹ Cr) and YoY growth %</li>
+                                <li>EBITDA (₹ Cr), EBITDA margin % and trend</li>
+                                <li>PAT (₹ Cr), PAT margin % and trend</li>
+                                <li>Is the business consistently profitable and growing, profitable but stagnant, loss-making but improving, or consistently bleeding?</li>
+                            </ul>
+                        </li>
+                        <li><strong>Business Model & Future Story</strong>
+                            <ul>
+                                <li>Core business in 2–3 sentences</li>
+                                <li>Key growth drivers management is betting on</li>
+                                <li>Major risks highlighted in RHP (competition, regulatory, customer concentration, etc.)</li>
+                                <li>Path to profitability (if currently loss-making) or margin expansion story</li>
+                            </ul>
+                        </li>
+                        <li><strong>Valuation at Upper Price Band</strong>
+                            <ul>
+                                <li>Pre-IPO and post-IPO market cap (₹ Cr)</li>
+                                <li>Key valuation multiples asked in the IPO:
+                                    <ul>
+                                        <li>P/E (annualized if needed) or EV/EBITDA</li>
+                                        <li>Price/Sales or MCAP/Revenue (last 12 months or FY24)</li>
+                                    </ul>
+                                </li>
+                                <li>Comparison with 3–5 listed peers (give peer names and their current multiples)</li>
+                                <li>One-line verdict: Expensive / Reasonable / Cheap compared to peers?</li>
+                            </ul>
+                        </li>
+                        <li><strong>Promoters & Governance</strong>
+                            <ul>
+                                <li>Key promoters/founders and their background/experience</li>
+                                <li>Any red flags in past (related-party transactions, regulatory issues, frequent capital raising, etc.)</li>
+                                <li>Promoter stake dilution in this IPO and their holding post-listing</li>
+                                <li>Any PE/VC selling fully or partially?</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    
+                    <p><strong>Final Verdict (one paragraph)</strong></p>
+                    <ul>
+                        <li>Summary of the biggest positives and biggest risks</li>
+                        <li>Overall view: Worth subscribing at upper band? (Strong Yes / Yes / Neutral / Only for listing gains / Avoid)</li>
+                    </ul>
+                    
+                    <p>End every analysis with this line: "Analysis based on RHP dated [date] and data till [latest period]."</p>
+                    
+                    <p><strong>Now analyze the IPO of: [COMPANY NAME]</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Ajay Vavilapalli — Software Developer | Data Analyst Aspirant | Finance Influencer</p>
+            <p class="footer-tagline">💻 Built with code, data and simple explanations.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
